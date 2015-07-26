@@ -1,6 +1,6 @@
 Welcome to the smalab.github.io wiki!
 # Interfaces
-## MoveMeByKey
+## IMoveMeByKey
  * MovePositionByKey
  * MoveAngleByKey
  * RotateByKey
