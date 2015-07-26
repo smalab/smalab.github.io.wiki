@@ -5,10 +5,10 @@ Welcome to the smalab.github.io wiki!
  * MovePositionByMouse
  * MovePositionByTouch
  * MovePositionByGyro
- * MoveAngleByKey
- * MoveAngleByMouse
- * MoveAngleByTouch
- * MoveAngleByGyro
+ * RotateByKey
+ * RotateByMouse
+ * RotateByTouch
+ * RotateByGyro
 
 
 
